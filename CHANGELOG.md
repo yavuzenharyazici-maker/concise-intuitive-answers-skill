@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.6.0
+
+- The plugin is back at the repository root, so the directory finds `.claude-plugin/plugin.json` without a path setting. The 2.5.0 subfolder made the directory's check at the root fail with "No plugin.json".
+- The eval suites moved off `main` to the `evals` branch, to keep them out of what the directory reads while it still refuses "files outside the allowed list". No change to the skill.
+
 ## 2.5.0
 
 - The plugin moved into the `concise-intuitive-answers/` folder, which holds only the manifest, icon, skill, `PREFERENCES.md`, README and license. The eval suites and the changelog stay outside it. This follows the plugin directory's advice for its "files outside the allowed list" refusal, which 2.4.1 did not clear. Submit the folder, not the repository root.
