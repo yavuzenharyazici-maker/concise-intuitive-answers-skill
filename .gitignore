@@ -1,4 +1,0 @@
-evals/results/
-evals-multi-turn/results/
-evals/**/*.jsonl
-evals-multi-turn/**/*.jsonl
