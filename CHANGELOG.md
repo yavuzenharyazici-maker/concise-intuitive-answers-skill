@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.0
+
+- The plugin moved into the `concise-intuitive-answers/` folder, which holds only the manifest, icon, skill, `PREFERENCES.md`, README and license. The eval suites and the changelog stay outside it. This follows the plugin directory's advice for its "files outside the allowed list" refusal, which 2.4.1 did not clear. Submit the folder, not the repository root.
+- The eval instructions say to copy an eval folder into the plugin folder before running it, since `claude plugin eval` reads cases from inside the plugin. No change to the skill.
+
 ## 2.4.1
 
 - Packaging for the plugin directory, which now refuses files outside its allowed list from unverified organizations. `LICENSE` is now `LICENSE.md`, `.gitignore` is removed, and the icon moved to `.claude-plugin/icon.png`. No change to the skill.

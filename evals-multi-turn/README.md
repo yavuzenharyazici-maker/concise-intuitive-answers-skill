@@ -5,6 +5,7 @@ These seven cases continue an earlier conversation. `claude plugin eval` reads t
 To run them:
 
 1. In each case folder, save the code block from `history.md` as `history.jsonl`.
-2. From the repository root, use the `claude plugin eval` command with its eval directory option set to `evals-multi-turn`, and Sonnet as both the model and the judge.
+2. Copy `evals-multi-turn/` into the `concise-intuitive-answers/` plugin folder.
+3. Use the `claude plugin eval` command on that folder with its eval directory option set to `evals-multi-turn`, and Sonnet as both the model and the judge.
 
-`history.jsonl` files are ignored by git.
+Do not commit the copies or the `history.jsonl` files.
