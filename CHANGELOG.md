@@ -27,7 +27,7 @@ Changes to how answers are written. Repository and packaging changes are left ou
 
 ## 2.2.0
 
-- The skill description was rewritten so that Sonnet loads the skill (16 of 48 tries before, 48 of 48 after).
+- The text that tells Claude when to load the skill was rewritten so that Sonnet loads the skill (16 of 48 tries before, 48 of 48 after).
 - LaTeX is the default in every Claude app, including Claude Code.
 - A request for a short answer is checked before a format is chosen.
 - "Answer first" now means: work the result out before writing it.
