@@ -2,7 +2,7 @@
   "name": "concise-intuitive-answers",
   "displayName": "Concise Intuitive Answers",
   "description": "Answers you can check: problems worked in steps up to the result, with intuition, a shown check, honest verdicts on your ideas, verified facts, LaTeX math, and a brief mode.",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "author": {
     "name": "Yavuz Enhar Yazıcı"
   },
@@ -18,5 +18,5 @@
     "concise",
     "intuition"
   ],
-  "icon": "./icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }

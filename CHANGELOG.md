@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.1
+
+- Packaging for the plugin directory, which now refuses files outside its allowed list from unverified organizations. `LICENSE` is now `LICENSE.md`, `.gitignore` is removed, and the icon moved to `.claude-plugin/icon.png`. No change to the skill.
+
 ## 2.4.0
 
 - Problems no longer open with the result. The setup or key idea comes first, then the numbered steps, then the result after the last step, then the check. Facts, decisions, verdicts and practical answers still answer first.
