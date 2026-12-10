@@ -2,6 +2,10 @@
 
 Changes to how answers are written. Repository and packaging changes are left out.
 
+## 2.7.1
+
+- The inline limit counts source characters, LaTeX commands included. Matrices, environments, `\\` line breaks and chains of equalities always go in display math. An inline matrix of about 52 source characters had stayed raw.
+
 ## 2.7.0
 
 - Inline math stays under about 40 characters between the dollars; longer formulas go in display math. Claude's apps left longer inline spans as raw text (41 characters rendered, 61 and longer did not).
