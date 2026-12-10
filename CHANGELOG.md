@@ -2,6 +2,11 @@
 
 Changes to how answers are written. Repository and packaging changes are left out.
 
+## 2.7.0
+
+- Inline math stays under about 40 characters between the dollars; longer formulas go in display math. Claude's apps left longer inline spans as raw text (41 characters rendered, 61 and longer did not).
+- `PREFERENCES.md` carries the same rule.
+
 ## 2.6.1
 
 - No change to the skill. This changelog now lists only changes to the answer style.
