@@ -2,6 +2,10 @@
 
 Changes to how answers are written. Repository and packaging changes are left out.
 
+## 2.7.2
+
+- Inline math avoids three more patterns that the apps left as raw text in a test: a span starting with a digit, text glued to the closing dollar (`$s$'s`), and a backslash-space inside. Bare numbers stay plain text.
+
 ## 2.7.1
 
 - The inline limit counts source characters, LaTeX commands included. Matrices, environments, `\\` line breaks and chains of equalities always go in display math. An inline matrix of about 52 source characters had stayed raw.
