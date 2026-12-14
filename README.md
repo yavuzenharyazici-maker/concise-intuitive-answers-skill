@@ -7,8 +7,8 @@ A Claude plugin for answers you can check: problems worked in steps up to the re
 | Folder or file | What it holds |
 |---|---|
 | [`concise-intuitive-answers/`](concise-intuitive-answers/) | The plugin: manifest, icon, skill, `PREFERENCES.md`, README, license |
-| [`evals/`](evals/) | 36 single-turn eval cases |
-| [`evals-multi-turn/`](evals-multi-turn/README.md) | 7 multi-turn eval cases |
+| [`evals/`](evals/) | 54 single-turn eval cases |
+| [`evals-multi-turn/`](evals-multi-turn/README.md) | 13 multi-turn eval cases |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history |
 
 ## Run the evals yourself
