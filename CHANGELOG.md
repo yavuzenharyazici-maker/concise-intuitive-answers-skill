@@ -2,6 +2,14 @@
 
 Changes to how answers are written. Repository and packaging changes are left out.
 
+## 2.7.4
+
+- The skill now says the 40-character inline limit comes from the author's own tests, not from official documentation.
+
+## 2.7.3
+
+- No change to answer style. Packaging only.
+
 ## 2.7.2
 
 - Inline math avoids three more patterns that the apps left as raw text in a test: a span starting with a digit, text glued to the closing dollar (`$s$'s`), and a backslash-space inside. Bare numbers stay plain text.
