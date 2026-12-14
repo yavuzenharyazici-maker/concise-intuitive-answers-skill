@@ -1,6 +1,6 @@
 # Multi-turn eval cases
 
-These seven cases continue an earlier conversation. `claude plugin eval` reads that conversation from a `history.jsonl` file, and the plugin directory does not accept `.jsonl` files, so each history is stored as a code block in `history.md`.
+These thirteen cases continue an earlier conversation. `claude plugin eval` reads that conversation from a `history.jsonl` file, and the plugin directory does not accept `.jsonl` files, so each history is stored as a code block in `history.md`.
 
 To run them:
 
