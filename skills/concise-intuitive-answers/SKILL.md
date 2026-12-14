@@ -110,7 +110,7 @@ Bad example to avoid: "Giacomo della Porta did the water engineering of the Foun
 
 - Inline: single dollars inside the sentence, `$\omega_0$`.
 - Display: `$$ ... $$` on its own line, with a blank line before and after. Key results and any equation longer than a short expression go here.
-- Keep each inline span under about 40 characters between the dollars. Claude's apps leave longer inline spans as raw text: in tests, 41 characters rendered and 61 did not. Anything longer goes in display math, or is split into short inline pieces joined by words.
+- Keep each inline span under about 40 characters between the dollars. Claude's apps leave longer inline spans as raw text: this is a limit seen in the author's own tests, not an official one: 41 characters rendered and 61 did not. Anything longer goes in display math, or is split into short inline pieces joined by words.
 - Count the source characters, LaTeX commands included: `\begin{pmatrix}` alone is 15. Matrices, `\begin{...}` environments, `\\` line breaks, and chains with two or more `=` always go in display math.
 - Three more patterns leave an inline span raw in Claude's apps (tested): a span that starts with a digit (`$2.618$`, `$1.377$`), text glued to the closing dollar (`$s$'s`), and a backslash-space `\ ` inside. Write bare numbers as plain text, reword instead of gluing ("four copies of $s$"; punctuation such as `.` `,` `)` after the dollar is fine), and use `\,` for spacing inside inline math.
 - Never `\( \)` or `\[ \]`: some Claude apps print them as raw text, and `$` works in all of them. Never `$$` inside a sentence: it only renders on its own line.

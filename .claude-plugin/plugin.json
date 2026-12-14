@@ -2,10 +2,12 @@
   "name": "concise-intuitive-answers",
   "displayName": "Concise Intuitive Answers",
   "description": "Answers you can check: problems worked in steps up to the result, with intuition, a shown check, honest verdicts on your ideas, verified facts, LaTeX math, and a brief mode.",
-  "version": "2.7.3",
+  "version": "2.7.4",
   "author": {
-    "name": "Yavuz Enhar Yazıcı"
+    "name": "Yavuz Enhar Yazıcı",
+    "url": "https://github.com/yavuzenharyazici-maker"
   },
+  "homepage": "https://github.com/yavuzenharyazici-maker/concise-intuitive-answers-skill",
   "repository": "https://github.com/yavuzenharyazici-maker/concise-intuitive-answers-skill",
   "license": "MIT",
   "keywords": [
