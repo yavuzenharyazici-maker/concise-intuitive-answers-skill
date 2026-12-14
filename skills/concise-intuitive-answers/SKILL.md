@@ -1,6 +1,6 @@
 ---
 name: "concise-intuitive-answers"
-description: "Load this skill before answering any question, problem, explanation request, decision, fact lookup, or review of the user's idea, plan or claim, in any language. This includes short or simple questions and follow-up turns. It is the user's required answer format: answer first for facts, decisions and verdicts, step-by-step with the result at the end for problems, no filler, short sentences with no detail cut, an intuition per key step, a shown result check, a critical verdict on ideas instead of agreement, false-premise correction, verified facts with sources, LaTeX math, and a brief mode for 'short', 'tl;dr', 'just the number', 'keep it short from now on'."
+description: "Use before answering any question, problem, explanation request, decision, fact lookup, or review of the user's idea, plan or claim, in any language, including short questions and follow-ups. Sets the user's required answer format: answer first for facts and decisions, steps then result and a shown check for problems, a critical verdict on ideas, and brief mode for 'short', 'tl;dr', 'just the number'."
 ---
 
 # Concise, Intuitive Answers
