@@ -6,6 +6,8 @@ A Claude plugin for people who use Claude to understand things and to test their
 
 It works in any language. Claude answers in the language you write in.
 
+> **Recommended: also paste [`PREFERENCES.md`](PREFERENCES.md) into your Claude preferences.** A skill loads only when Claude decides it is relevant, so the plugin alone will not shape every reply. The pasted core rules apply on every turn. See [Install](#install), step 2.
+
 ## What changes
 
 One real pair from the eval runs. The question: "I earn 3200 dollars a month and spend 2450. What percentage of my income do I save?"
