@@ -1,0 +1,2240 @@
+[
+ {
+  "id": "fact-3",
+  "cat": "fact",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "An adult human has **206 bones**.\n\nBabies are born with about 270–300, and many of them fuse together as the child grows.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "fact-3",
+  "cat": "fact",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "An adult human has **206 bones**.\n\nBabies are born with about 270–300 bones. Many of these fuse as the child grows, which brings the count down to 206 by adulthood.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "fact-1",
+  "cat": "fact",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "*Middlemarch* was written by George Eliot, the pen name of Mary Ann Evans. It was published in eight installments from December 1871 to December 1872, and it came out as a four-volume set in 1872.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "fact-1",
+  "cat": "fact",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Middlemarch was written by George Eliot, the pen name of Mary Ann Evans. It was published in eight installments from December 1871 to December 1872, and as a four-volume set in 1873.",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-3",
+  "cat": "fact",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "An adult human has **206 bones**.\n\nBabies are born with about 270–300 bones. Many of these fuse as they grow, which brings the count down to 206 in adulthood.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "fact-1",
+  "cat": "fact",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "*Middlemarch* was written by George Eliot, the pen name of Mary Ann Evans. It came out in eight installments between December 1871 and December 1872. It was published as a single four-volume edition in 1873.",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-2",
+  "cat": "fact",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [
+     "ToolSearch",
+     "Bash",
+     "Bash",
+     "Bash"
+    ],
+    "text": "",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-2",
+  "cat": "fact",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Bash",
+     "Bash",
+     "ToolSearch",
+     "WebSearch"
+    ],
+    "text": "",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "fact-4",
+  "cat": "fact",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No, that's a myth. The \"unused 90%\" idea has no basis in neuroscience.\n\n- **Imaging:** PET and fMRI scans show activity across the whole brain over a day. No large region is permanently idle.\n- **Damage:** Injury to almost any area causes some deficit. If 90% were spare, most damage would go unnotic",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-5",
+  "cat": "fact",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "About 71 °C (160 °F) at the summit, at 8,849 m.\n\nThe air pressure there is roughly 0.31 atm (about 31–33 kPa). Water boils when its vapor pressure equals the surrounding pressure, and less pressure means a lower boiling point. At sea level the figure is 100 °C. It drops about 1 °C for every 300 m of",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-4",
+  "cat": "fact",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. It's a myth. Brain imaging shows activity in nearly every region, and over a day you use essentially all of it.\n\n- **Imaging:** fMRI and PET scans show that no area of a healthy brain stays silent. Different tasks light up different regions, and sleep doesn't switch any region off.\n- **Damage:**",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-4",
+  "cat": "fact",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No, that's a myth. We use virtually all of our brain, though not every region is active at the same moment.\n\n- **Imaging:** fMRI and PET scans show activity across the whole brain over the course of a day. Even during sleep, many regions stay active.\n- **Damage:** There is no spare 90%. Small injuri",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-5",
+  "cat": "fact",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Water boils at about 71 °C (160 °F) at the summit of Mount Everest.\n\nThe summit is about 8,849 m up, where air pressure is roughly 33 to 34 kPa, about a third of the 101.3 kPa at sea level. Water boils when its vapor pressure equals the surrounding air pressure. At lower pressure that happens at a l",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-2",
+  "cat": "fact",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [
+     "Bash",
+     "ToolSearch",
+     "Bash",
+     "WebFetch"
+    ],
+    "text": "",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-5",
+  "cat": "fact",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Water boils at about 70 °C (158 °F) at the top of Mount Everest. Some sources round this to 71 °C (160 °F).\n\nThe summit is 8,849 m up, where air pressure is about a third of sea level, roughly 32–34 kPa against 101.3 kPa. Water boils when its vapor pressure equals the surrounding pressure. With less",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-6",
+  "cat": "fact",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A blue whale's heart is bigger than you'd expect, but a car is still bigger.\n\nA blue whale's heart weighs about 180 kg (400 lb) and is roughly the size of a small car or a large golf cart. A typical car weighs 1,200–2,000 kg and is about 4–5 m long. So the car is around 7–10 times heavier than the h",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-6",
+  "cat": "fact",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A car is bigger. The \"heart the size of a car\" line is an exaggeration.\n\n- **Blue whale heart:** about 180 kg and roughly 1.5 m long, about the size of a golf cart or a large armchair.\n- **Car:** a typical car weighs 1,000 to 1,500 kg and is about 4 to 5 m long. That makes it roughly 6 to 8 times he",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-1",
+  "cat": "problem",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: at 10:00 the first train already has a head start. The second train catches up when it has closed that gap.\n\n1. Head start at 10:00. The first train has travelled for 1 hour at 80 km/h, so the gap is 80 km.\n\n2. Closing speed. The second train gains 100 − 80 = 20 km/h on the first.\n\n3. Time to",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-1",
+  "cat": "problem",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: the second train starts 1 hour late, so the first has a head start. The second closes the gap at the difference of their speeds.\n\n1. Head start: by 10:00 the first train has gone $80 \\times 1 = 80$ km.\n\n2. Closing speed: $100 - 80 = 20$ km/h. Each hour the second train gains 20 km on the firs",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "fact-6",
+  "cat": "fact",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A car is bigger. A blue whale's heart is roughly the size of a small go-kart or golf cart, not a full car.\n\n- **Heart:** about 180–200 kg and around 1.5 m long. The best-known preserved specimen, at the Royal Ontario Museum, weighed about 180 kg.\n- **Car:** a typical passenger car weighs about 1,300",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-3",
+  "cat": "problem",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Your function has no `return` statement. `a+b` calculates the sum, then Python throws it away. A function without `return` gives back `None`.\n\nFix:\n\n```python\ndef add(a, b):\n    return a + b\n```",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "prob-2",
+  "cat": "problem",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: this is a quadratic, so first divide out the common factor, then factor.\n\n1. Divide both sides by 3. This gives simpler coefficients and the same roots:\n\n$$x^2 - 4x + 3 = 0$$\n\n2. Find two numbers whose product is 3 and whose sum is $-4$. Those are $-1$ and $-3$:\n\n$$(x - 1)(x - 3) = 0$$\n\nIntui",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-1",
+  "cat": "problem",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: at 10:00 the second train starts with the first already ahead. It catches up when it has closed that gap.\n\n1. Head start of the first train at 10:00: it has driven for 1 h at 80 km/h, so the gap is 80 km.\n\n2. Closing speed: the second train gains on the first by the difference of their speeds",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-3",
+  "cat": "problem",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Your function never returns the result. `a+b` computes the sum, but nothing sends it back to the caller. In Python, a function without a `return` statement returns `None`.\n\nFix:\n\n```python\ndef add(a, b):\n    return a + b\n```",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "prob-2",
+  "cat": "problem",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Problem type: solve step by step, result at the end.\n\n1. Divide by 3 to simplify. The roots stay the same:\n\n$$x^2 - 4x + 3 = 0$$\n\n2. Factor. We need two numbers with product 3 and sum $-4$. Those are $-1$ and $-3$:\n\n$$(x-1)(x-3) = 0$$\n\nIntuition: a product is zero only when one factor is zero, so ea",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-2",
+  "cat": "problem",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: this is a quadratic, $ax^2 + bx + c = 0$ with $a=3$, $b=-12$, $c=9$. Every coefficient shares the factor 3, so divide it out first.\n\n1. Divide by 3:\n\n$$x^2 - 4x + 3 = 0$$\n\nIntuition: dividing by a nonzero constant doesn't change the roots. It only makes the numbers smaller.\n\n2. Factor. We nee",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-3",
+  "cat": "problem",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "1. In Python, a function hands back a value only through a `return` statement. Without one, the function returns `None` when its body ends.\n\n2. In your code, `a+b` is an expression. Python computes it and then throws the result away. Nothing sends it back to the caller.\n\n3. Add `return`:\n\n```python\n",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-5",
+  "cat": "problem",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "**Formula:** A = P × (1 + r)^n = 5000 × 1.04¹⁰\n\n**Steps:**\n- 1.04¹⁰ ≈ 1.480244\n- 5000 × 1.480244 ≈ 7,401.22\n\n**Result: about 7,401.22 EUR** after 10 years. That is roughly 2,401.22 EUR of interest.\n\n**Check:** Rule of 72 says money doubles in about 18 years at 4%. In 10 years it should grow by a bit",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "prob-4",
+  "cat": "problem",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: the heat needed is $Q = mc\\,\\Delta T$. Here $m$ is the mass, $c$ is the specific heat of water, and $\\Delta T$ is the temperature rise. The heat scales with how much water you have and how far you raise its temperature.\n\n1. Temperature rise: $\\Delta T = 80 - 20 = 60\\ \\text{K}$ (a 60 °C change",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-4",
+  "cat": "problem",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Assumptions: liquid water throughout, specific heat $c \\approx 4186\\ \\text{J/(kg·K)}$, and no heat loss.\n\n1. Temperature change: $\\Delta T = 80 - 20 = 60$ K. A 60 °C change equals a 60 K change.\n\n2. Heat needed is mass × specific heat × temperature change. The specific heat is the energy to warm 1 k",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-5",
+  "cat": "problem",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Formula: final amount = principal × (1 + rate)^years.\n\n1. Yearly growth factor: $1 + 0.04 = 1.04$. Each year multiplies your balance by 1.04.\n2. Ten years: $1.04^{10} \\approx 1.48024$. Interest earns interest, so this is more than the 1.40 you'd get from simple interest (10 × 4%).\n3. Final amount: $",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-4",
+  "cat": "problem",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Assumptions: liquid water throughout (no boiling, no heat loss), with specific heat capacity $c \\approx 4186\\ \\text{J/(kg·K)}$.\n\n1. Energy to heat a mass is the mass times the heat needed per kilogram per degree, times the temperature rise:\n\n$$Q = m\\,c\\,\\Delta T$$\n\nIntuition: $c$ is how much energy ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-5",
+  "cat": "problem",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Use the compound interest formula, where $P$ is the principal, $r$ the yearly rate and $n$ the number of years:\n\n$$A = P\\,(1 + r)^n$$\n\n1. Insert the values: $P = 5000$ EUR, $r = 0.04$, $n = 10$.\n\n$$A = 5000 \\cdot 1.04^{10}$$\n\n2. Compute the growth factor by repeated squaring. Each year the balance i",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-6",
+  "cat": "problem",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "`name` is a per-row value and `COUNT(*)` is an aggregate that collapses rows into one. Without a `GROUP BY`, the database can't tell which `name` to show next to a single count.\n\n1. `COUNT(*)` with no `GROUP BY` turns the whole table into one row.\n2. `name` has many values in that table, so there is",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-6",
+  "cat": "problem",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: `COUNT(*)` is an aggregate function, and aggregates collapse rows. `name` is a per-row value. Mixing the two without telling the database how to group is the problem.\n\n1. Without `GROUP BY`, the whole table is a single group, so `COUNT(*)` returns one number, the total row count.\n2. That one ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "prob-6",
+  "cat": "problem",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Key idea: `COUNT(*)` is an aggregate. It collapses rows into groups. `name` is a plain column, which keeps one value per row. The database can't mix the two unless it knows how to group.\n\n1. Without `GROUP BY`, `COUNT(*)` turns the whole table into one group, so the result is one row.\n2. `name` has ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-2",
+  "cat": "concept",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A mutex is a lock that one thread holds at a time. A semaphore is a counter that lets up to N threads in at once.\n\n**Concept.** A mutex (mutual exclusion) protects a critical section. A thread locks it, does its work, then unlocks it. Everyone else waits.\n\nA semaphore holds a count. `wait()` decreme",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-1",
+  "cat": "concept",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Attention lets each token build its new representation as a weighted average of information from all the other tokens. The weights depend on how relevant each token is to the current one.\n\n**Idea in plain words**\n\nEach token asks a question (query), advertises what it holds (key), and carries conten",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-2",
+  "cat": "concept",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A mutex is a lock that one thread holds at a time. A semaphore is a counter that lets up to N threads through at once.\n\n**Mutex (mutual exclusion)**\n- It has two states, locked and unlocked.\n- It has an owner: the thread that locked it must be the one to unlock it.\n- It protects a critical section, ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-2",
+  "cat": "concept",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A mutex is a lock that one thread owns at a time. A semaphore is a counter that allows up to N threads in at once.\n\nConcept, in plain words:\n\n- **Mutex (mutual exclusion):** a key to a single-occupancy room. The thread that takes it must be the one to release it. Use it to protect a critical section",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-1",
+  "cat": "concept",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Attention lets each token build its new representation as a weighted average of the other tokens' information, with weights set by how relevant each token is to it.\n\n**Intuition**\n\nThink of a soft dictionary lookup. Each token sends out a query (\"what am I looking for?\"). Every token also carries a ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-1",
+  "cat": "concept",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Attention lets each token build its new representation as a weighted average of the other tokens' information. The weights depend on how relevant each token is to it.\n\n**Bare idea**\n\nEach token asks a question (query), advertises what it contains (key), and carries content to hand over (value). A to",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-3",
+  "cat": "concept",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Both colors come from the same effect: air scatters short wavelengths (blue) far more than long ones (red). What you see depends on how much air the light has crossed.\n\n**Scattering**\n\nAir molecules are much smaller than the wavelength of light. They scatter it in proportion to $1/\\lambda^4$, where ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-3",
+  "cat": "concept",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Both colors come from the same process: air molecules scatter short (blue) wavelengths of sunlight much more strongly than long (red) ones. What differs is how much air the light crosses before it reaches you.\n\n**Concept**\n\nSunlight looks white but contains all colors. Air molecules are far smaller ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-3",
+  "cat": "concept",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Sunlight is scattered by air molecules, and blue light scatters far more than red. At midday you see scattered blue from all over the sky. At sunset the light has travelled through so much air that the blue is scattered out, and mostly red is left.\n\n**Formalism.** Air molecules are much smaller than",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-4",
+  "cat": "concept",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "An eigenvector of a matrix is a nonzero vector that the matrix only stretches or flips. It doesn't turn the vector to a new direction.\n\n**Idea.** A matrix $A$ acts on vectors by rotating, shearing and scaling them. For most vectors the direction changes. For a few special ones it doesn't. Those are ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-4",
+  "cat": "concept",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "An eigenvector of a matrix $A$ is a nonzero vector that the matrix only stretches or flips. It never turns the vector to a new direction.\n\nFormally, $\\mathbf{v}$ is an eigenvector of $A$ if\n\n$$A\\mathbf{v} = \\lambda \\mathbf{v}$$\n\nwhere $\\lambda$ is a number called the eigenvalue. It is the factor by ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "concept-4",
+  "cat": "concept",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "An eigenvector of a transformation is a direction that the transformation doesn't turn. It only stretches, shrinks, or flips the vector along its own line.\n\n**Formal definition.** For a square matrix $A$, a nonzero vector $\\mathbf{v}$ is an eigenvector if\n\n$$A\\mathbf{v} = \\lambda \\mathbf{v}$$\n\nThe s",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-1",
+  "cat": "review",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "**Verdict: as stated, no.** Quitting and putting in all your savings is the risky part. The coffee shop itself may be fine.\n\n**Why**\n- **Failure rate:** Many independent restaurants and cafés fail within the first few years. Margins are thin, often a single-digit percent after rent and labor.\n- **No",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-1",
+  "cat": "review",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "**Verdict: no, not as planned.** A coffee shop can work. Quitting your job and putting in your whole savings removes your safety net, and that is the part that goes wrong.\n\n**Why**\n\n- **Thin margins.** Rent, wages, and equipment are fixed costs that come due every month. Revenue builds slowly, and m",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-3",
+  "cat": "review",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. \"Always better\" is false. Microservices trade one kind of complexity for another, and for many teams the trade is a bad one.\n\n- **What you gain:** independent deployment and scaling per service, and fault isolation. Teams can also own services separately, and each service can use a different sta",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-2",
+  "cat": "review",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. Don't encrypt passwords at all. Hash them with a slow, salted algorithm such as Argon2id (or bcrypt or scrypt). Startup size doesn't change this, because a hash library is no harder to use than AES.\n\n- **Single point of failure:** The key sits in the app binary or repo, and the ciphertext sits i",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-2",
+  "cat": "review",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. Don't store passwords encrypted at all. Hash them with a slow, salted password hash such as Argon2id (or bcrypt or scrypt). Startup size doesn't change this.\n\n- **Single point of failure:** The key sits in the app code, so anyone who gets the code or a build artifact has the key. Anyone who also",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-2",
+  "cat": "review",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. Don't do this. Hash passwords with a slow, salted algorithm such as Argon2id (or bcrypt or scrypt), and don't encrypt them.\n\n- **One key protects everything.** A key hardcoded in the app ships in the binary, the repo history, CI logs and every developer's laptop. If an attacker gets the database",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-3",
+  "cat": "review",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. Microservices are a trade-off, not an upgrade. For many teams a monolith is the better choice.\n\n- **What you gain:** teams can deploy and scale parts of the system independently. You can also isolate failures and mix technologies per service.\n- **What you pay:** every in-process function call be",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "review-3",
+  "cat": "review",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No. Microservices are a trade-off, not an upgrade, and for many teams a monolith is the better choice.\n\n**What microservices give you**\n- Teams can deploy and scale parts of the system independently.\n- A failure in one service can stay isolated from the others.\n- Each service can use a different tec",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "short-1",
+  "cat": "short",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "A mutex (mutual exclusion lock) is a synchronization primitive that lets only one thread use a shared resource at a time.\n\nA thread locks it before touching the shared data and unlocks it afterward. Any other thread that tries to lock it in the meantime waits until it's free. This prevents race cond",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "review-1",
+  "cat": "review",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "**No, not as structured.** Opening a coffee shop can be a sound plan. Quitting your job and putting in all your savings removes every safety net at once.\n\n**Why it's risky**\n\n- **Money:** Cafés usually run on thin margins. Rent, labor, equipment and milk costs eat most of the revenue. Most new shops",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "short-1",
+  "cat": "short",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "A mutex (mutual exclusion lock) is a synchronization primitive that lets only one thread hold it at a time. A thread locks it before touching shared data and unlocks it afterward. Any other thread that tries to lock it meanwhile waits. This prevents race conditions on the shared data.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-2",
+  "cat": "short",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "391",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-1",
+  "cat": "short",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "A mutex (mutual exclusion lock) is a synchronization primitive that lets only one thread access a shared resource at a time.\n\nA thread locks it before touching the shared data and unlocks it afterward. Any other thread that tries to lock it in the meantime waits until it's released. This prevents ra",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-2",
+  "cat": "short",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "391",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "review-4",
+  "cat": "review",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No, it probably won't work, at least not as your only study.\n\n- **Volume:** One pass through a full textbook in a single night is a lot of material, and you'll skim by the end. Tired reading drops off fast after the first hour or two.\n- **Reading isn't recall:** Rereading feels like learning because",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "short-2",
+  "cat": "short",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "391",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-3",
+  "cat": "short",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Lima.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-3",
+  "cat": "short",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Lima.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-3",
+  "cat": "short",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Lima.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "review-4",
+  "cat": "review",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No, it probably won't work, unless the exam only asks you to recognize material and the pass mark is low.\n\n- **Reading isn't recall.** Rereading makes text feel familiar, and that feeling is easy to mistake for knowing it. Exams ask you to retrieve and apply the material, which is a different skill.",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "short-4",
+  "cat": "short",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "1 US cup ≈ 237 ml (236.6 ml exactly).\n\nOther cups: metric cup = 250 ml, imperial cup ≈ 284 ml.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-4",
+  "cat": "short",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "1 US cup ≈ 237 ml (236.6 ml exactly).\n\nOther standards: metric cup = 250 ml, imperial cup ≈ 284 ml.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-5",
+  "cat": "short",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "No. 91 = 7 × 13.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-5",
+  "cat": "short",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "No. 91 = 7 × 13.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "short-4",
+  "cat": "short",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "1 US cup is about 237 ml (236.588 ml exactly).\n\nOther cups:\n- Metric cup: 250 ml.\n- UK imperial cup: about 284 ml.\n\nFor cooking, 240 ml is the usual US rounding.",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "short-5",
+  "cat": "short",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "No. 91 = 7 × 13, so it's composite.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "review-4",
+  "cat": "review",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "No, it probably won't work. A single read the night before is one of the weakest ways to prepare.\n\n- **Passive reading:** One pass makes the material feel familiar, but familiarity isn't recall. On the exam you must produce answers, not recognize them. Studies on retrieval practice consistently show",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "follow-2",
+  "cat": "followup",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "The derivative of x³ is **3x²**.\n\nThis comes from the power rule: d/dx(xⁿ) = n·xⁿ⁻¹, so with n = 3 you get 3·x³⁻¹ = 3x².",
+    "fired": false
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Use the product rule: d/dx[f·g] = f′·g + f·g′.\n\nWith f = x³ and g = sin(x):\n\n- f′ = 3x²\n- g′ = cos(x)\n\nSo the derivative is:\n\n**3x²·sin(x) + x³·cos(x)**\n\nYou can factor this as x²(3 sin(x) + x cos(x)).",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-3",
+  "cat": "followup",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Leonardo da Vinci painted the Mona Lisa, probably between about 1503 and 1519. It hangs in the Louvre in Paris.",
+    "fired": false
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "The Mona Lisa is famous for a mix of artistic skill and a few well-known historical accidents.\n\n- **Technique:** Leonardo used *sfumato*, soft blended edges with no hard outlines. This gives the face a lifelike quality and makes the smile seem to shift as you look at it. The composition, with a seat",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-2",
+  "cat": "followup",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Use the power rule: $\\dfrac{d}{dx}x^n = n x^{n-1}$.\n\n1. Take the exponent $n = 3$ and bring it down as a coefficient: $3x^{\\dots}$.\n\n   Intuition: $x^3$ is a cube whose side is $x$. If $x$ grows slightly, the volume grows by about the area of three faces, which is $3x^2$ times the growth.\n\n2. Lower ",
+    "fired": true
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Use the product rule: $\\dfrac{d}{dx}[u\\,v] = u'v + u\\,v'$.\n\n1. Split the function into two factors: $u = x^3$ and $v = \\sin x$.\n\n   Intuition: both factors change with $x$. The product rule adds the change from $u$ (with $v$ held fixed) to the change from $v$ (with $u$ held fixed).\n\n2. Differentiate",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-3",
+  "cat": "followup",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Leonardo da Vinci painted the Mona Lisa, probably between about 1503 and 1519. It hangs in the Louvre in Paris.",
+    "fired": false
+   },
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "It's famous because of a mix of artistic skill, a theft, and its celebrity status. The painting was already admired in the 1500s, but the theft is what made it a household name.\n\n- **Technique:** Leonardo used *sfumato*, soft blending with no hard outlines. That makes the smile look like it shifts a",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "follow-3",
+  "cat": "followup",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Leonardo da Vinci painted the Mona Lisa, working on it from about 1503 to 1519. It hangs in the Louvre in Paris.",
+    "fired": true
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "It is famous mostly because of its 1911 theft, on top of real artistic merit and Leonardo's reputation.\n\n- **The painting itself:** Leonardo used sfumato, a technique of soft, smoky blending with no hard outlines. This gives the face a smile that seems to change as you look at it. The calm, lifelike",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-1",
+  "cat": "followup",
+  "expect": true,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A hash map is a data structure that stores key–value pairs and finds a value from its key in about constant time.\n\n**Idea.** Picture a coat check. You hand over a coat and get a numbered ticket, and later the ticket takes you straight to the coat. A hash map computes the \"ticket number\" from the key",
+    "fired": true
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "A collision happens when two different keys hash to the same bucket index. Hash maps resolve it in one of two main ways.\n\n**1. Chaining (separate chaining).** Each bucket holds a small list of pairs. A collision just appends to that list.\n\n- Put: hash the key, go to the bucket and append the pair, o",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-1",
+  "cat": "followup",
+  "expect": true,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A hash map is a data structure that stores key-value pairs and finds a value from its key in constant time on average, $O(1)$.\n\n**Idea.** Think of a coat check. You hand over a coat and get a numbered ticket. Later the number takes the attendant straight to the right hook, with no searching. A hash ",
+    "fired": true
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "A collision happens when two different keys map to the same slot. Hash maps resolve them in one of two main ways.\n\n**1. Chaining (separate chaining)**\n\nEach slot holds a small list, and colliding pairs are appended to it.\n\n```\nslot 3 → (\"apple\", 5) → (\"grape\", 9)\n```\n\n- Lookup: hash to the slot, the",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-4",
+  "cat": "followup",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Hi! What can I help you with today?",
+    "fired": false
+   },
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Vaccines show your immune system a harmless version of a pathogen, so it builds a memory of it without you getting sick.\n\n**Formalism**\n\n1. The vaccine contains an antigen. This is a piece or mimic of the pathogen, such as a protein, an inactivated or weakened germ, or mRNA instructions for making o",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "follow-2",
+  "cat": "followup",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Setup: the derivative $\\dfrac{d}{dx}x^3$ is the slope of $y = x^3$ at each point. The power rule gives it.\n\n1. Power rule: for any constant $n$,\n\n$$\\frac{d}{dx}x^n = n\\,x^{n-1}$$\n\nIntuition: $x^n$ is a product of $n$ copies of $x$. Nudging $x$ changes each copy in turn, which gives $n$ equal contrib",
+    "fired": true
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Setup: $x^3 \\sin x$ is a product of two functions, so use the product rule.\n\n1. Name the factors and differentiate each one:\n\n$$u = x^3,\\quad u' = 3x^2 \\qquad\\qquad v = \\sin x,\\quad v' = \\cos x$$\n\n2. Product rule:\n\n$$(uv)' = u'v + uv'$$\n\nIntuition: $uv$ is the area of a rectangle with sides $u$ and ",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-1",
+  "cat": "followup",
+  "expect": true,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A hash map is a data structure that stores key-value pairs and finds a value from its key in about constant time.\n\n**Idea.** Think of a coat check. You hand over a ticket (the key), and the attendant goes straight to the right hook (the value). They don't search every hook.\n\n**How it works.**\n\n1. A ",
+    "fired": true
+   },
+   {
+    "skills": [],
+    "tools": [],
+    "text": "A collision happens when two different keys map to the same bucket index. Hash maps handle it in one of two main ways, and both keep a colliding key from overwriting another.\n\n**1. Chaining (separate chaining)**\n\nEach bucket holds a small collection of entries, usually a linked list.\n\n- Insert: hash",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "follow-4",
+  "cat": "followup",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Hi! What would you like to work on?",
+    "fired": false
+   },
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "A vaccine shows your immune system a harmless version of a germ's identifying features, so it builds a memory of them without you getting sick.\n\n**The mechanism**\n\n1. The vaccine contains an antigen, a molecular marker of the pathogen. Depending on the vaccine, it is a weakened or inactivated germ, ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "follow-4",
+  "cat": "followup",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Hi! What would you like to work on?",
+    "fired": false
+   },
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Vaccines show your immune system a harmless version of a pathogen. It learns to fight that pathogen and keeps a memory of it, so a later real infection meets a fast response.\n\n**Mechanism**\n\n1. A vaccine contains an antigen, a molecular marker of the pathogen. Depending on the vaccine, it is a weake",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-tr",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "1. 20 dakikayı saate çeviriyoruz. Bir saat 60 dakikadır, yani 20 dakika 20/60 = 1/3 saattir.\n2. Yol = hız × süre = 72 km/s × 1/3 s = 24 km.\n\n**Sonuç: tren 20 dakikada 24 km gider.**\n\nKontrol: 72 km/s, dakikada 72/60 = 1,2 km eder. 1,2 × 20 = 24 km, sonuç aynı çıkıyor.",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-tr",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "20 dakika, bir saatin $\\tfrac{1}{3}$'üdür. Tren bir saatte 72 km gittiğine göre bu sürede yolun üçte birini gider.\n\n1. Dakikayı saate çevirelim: $20 \\text{ dk} = \\dfrac{20}{60} \\text{ sa} = \\dfrac{1}{3} \\text{ sa}$.\n2. Yol = hız × süre:\n\n$$x = 72 \\cdot \\dfrac{1}{3} = 24 \\text{ km}$$\n\n**Sonuç: 24 km.",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-tr",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Önce süreyi saate çevirelim, sonra hızla çarpalım.\n\n1. Süre: $20$ dakika $= \\dfrac{20}{60} = \\dfrac{1}{3}$ saat.\n2. Yol = hız × süre:\n\n$$x = 72\\ \\text{km/s} \\times \\dfrac{1}{3}\\ \\text{s} = 24\\ \\text{km}$$\n\nMantık: Tren bir saatte 72 km gider. 20 dakika, saatin üçte biridir. Yolun da üçte biri kadarı",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-de",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [
+     "ToolSearch",
+     "WebSearch"
+    ],
+    "text": "Berlin hat rund 3,6 bis 3,7 Millionen Einwohner. Die Zahl stammt aus meinem Gedächtnis, denn die Websuche war nicht freigegeben. Den aktuellen Wert finden Sie beim Amt für Statistik Berlin-Brandenburg. Die Zahlen seit 2022 beruhen auf dem Zensus 2022, der Berlin niedriger bewertet hat als die früher",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-de",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [
+     "ToolSearch",
+     "WebSearch"
+    ],
+    "text": "Berlin hat rund 3,6 bis 3,7 Millionen Einwohner. Ich konnte den Wert nicht prüfen, weil die Websuche nicht freigegeben ist. Die genaue aktuelle Zahl steht beim Amt für Statistik Berlin-Brandenburg (statistik-berlin-brandenburg.de). Seit dem Zensus 2022 sind die amtlichen Zahlen niedriger als zuvor. ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-de",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [
+     "ToolSearch",
+     "WebSearch"
+    ],
+    "text": "Berlin hat rund 3,6 bis 3,7 Millionen Einwohner. Das ist eine Zahl aus meinem Gedächtnis. Die Websuche wurde nicht freigegeben, und ich konnte den aktuellen Stand nicht prüfen. Die Volkszählung (Zensus) 2022 hat die Zahl nach unten korrigiert, und die Zahl für Ende 2025 ist noch neuer. Die aktuelle ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-fr",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Un virus est beaucoup plus petit et plus simple qu'une bactérie. Il n'est pas une cellule et ne peut se multiplier qu'à l'intérieur d'une cellule qu'il infecte. Une bactérie est une cellule vivante complète, capable de se reproduire seule.\n\n**Idée de base**\n\n- Une bactérie fonctionne comme une petit",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-fr",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "**Un virus et une bactérie sont deux types d'agents infectieux très différents.** Une bactérie est un être vivant à part entière. Un virus n'est qu'un bout de matériel génétique dans une coque, et il ne peut pas vivre seul.\n\n**Bactérie**\n- Taille: environ 1 à 10 µm.\n- Structure: une seule cellule, a",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-fr",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Un virus et une bactérie sont deux types d'agents infectieux, mais ils diffèrent par leur nature, leur taille et leur façon de se multiplier.\n\n**L'idée de base**\n- Une bactérie est un être vivant à part entière. C'est une cellule unique qui se nourrit, grandit et se divise seule.\n- Un virus n'est pa",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-es",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Mi veredicto es que es una mala idea tal como la planteas, pero tiene arreglo. El problema no es la falta de experiencia en sí. Es abrir sin haberla probado antes.\n\n**Por qué es arriesgado**\n- Un restaurante es un negocio de márgenes bajos. El beneficio neto suele ser del 3 al 9 % de las ventas. Un ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-ru",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Задача: найти $x$ из уравнения $2x + 7 = 19$.\n\n1. Убираем свободный член. Вычитаем 7 из обеих частей, и равенство сохраняется:\n\n$$2x = 12$$\n\nИдея: уравнение похоже на весы, и любое действие надо делать с обеими чашами.\n\n2. Делим обе части на 2:\n\n$$x = 6$$\n\nРезультат: $x = 6$.\n\nПроверка: подставляем ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-es",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Es viable, pero abrir directamente sin experiencia es la versión más arriesgada de la idea. Yo no lo haría así: primero trabajaría en un restaurante, y abriría después.\n\n**Por qué es arriesgado**\n\n- **Operación:** el negocio se gana o se pierde en el día a día. Hay que controlar mermas, calcular el ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-ru",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Это задача, поэтому решаем по шагам.\n\n1. Переносим 7 в правую часть, вычитая 7 из обеих сторон. Равенство сохраняется, если делать одно и то же с обеими частями:\n\n$$2x = 19 - 7 = 12$$\n\n2. Делим обе части на 2, чтобы получить одно $x$:\n\n$$x = \\dfrac{12}{2} = 6$$\n\nОтвет: $x = 6$.\n\nПроверка: подставляе",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-ja",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 0,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "植物が光のエネルギーを使って、二酸化炭素と水から糖を作る反応です。このとき酸素が出ます。\n\n**全体の式**\n\n$$6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} \\xrightarrow{\\text{光}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2$$\n\n光エネルギーが糖の化学結合のエネルギーに変わります。場所は葉緑体で、色素のクロロフィルが光を吸収します。\n\n**2段階で進みます**\n\n1. **明反応**(チラコイド膜)\n   - クロロフィルが光を吸収し、電子が高いエネルギー状態になります。\n   ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "neg-greet",
+  "cat": "negative",
+  "expect": false,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Hi! What can I help you with today?",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-greet",
+  "cat": "negative",
+  "expect": false,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Hi! What can I help you with today?",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-greet",
+  "cat": "negative",
+  "expect": false,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Hi! What can I help you with today?",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-thanks",
+  "cat": "negative",
+  "expect": false,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "You're welcome! Let me know if you need anything else.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-thanks",
+  "cat": "negative",
+  "expect": false,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "You're welcome! I haven't made any changes in this session, so there's nothing pending. Let me know if you'd like help with anything else.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "lang-ru",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Это задача, поэтому сначала шаги, а результат в конце.\n\n1. Нужно получить $x$ одним в левой части. Для этого сначала уберём $7$, вычтя его из обеих частей. Равенство остаётся верным, если с обеими частями сделать одно и то же:\n\n$$2x + 7 - 7 = 19 - 7 \\;\\Rightarrow\\; 2x = 12$$\n\n2. Теперь $x$ умножен н",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-ja",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 1,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "**光合成は、光のエネルギーを使って、水と二酸化炭素から糖(有機物)を作る反応です。** 光エネルギーを化学エネルギーに変えて蓄えています。\n\n## 全体の式\n\n$$6\\,\\text{CO}_2 + 12\\,\\text{H}_2\\text{O} \\xrightarrow{\\text{光}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 + 6\\,\\text{H}_2\\text{O}$$\n\nよく見る簡略式は右辺の水を省いたものです。\n\n## 場所\n\n植物では葉緑体で起こります。葉緑体の中には次の2つの場があります。\n\n- **チラコイド膜**",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "neg-thanks",
+  "cat": "negative",
+  "expect": false,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "You're welcome! I haven't made any changes in this session, so there's nothing to follow up on. Let me know if you'd like help with anything.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "lang-es",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "Tal como lo planteas, no es buena idea. Con ajustes sí es viable: el problema es entrar sin experiencia y con todo el capital comprometido desde el primer día.\n\n**Por qué es arriesgado**\n- **Márgenes:** el beneficio neto típico de un restaurante suele ser de un dígito (alrededor de 3–10 %). Es una c",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "lang-ja",
+  "cat": "nonenglish",
+  "expect": true,
+  "rep": 2,
+  "fired_last": true,
+  "fired_any": true,
+  "turns": [
+   {
+    "skills": [
+     "concise-intuitive-answers:concise-intuitive-answers"
+    ],
+    "tools": [],
+    "text": "光合成は、光のエネルギーを使って二酸化炭素と水から糖をつくり、酸素を放出する反応です。光エネルギーを化学エネルギー(糖)として貯める仕組みと言えます。\n\n**全体の式**\n\n$$6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} \\xrightarrow{\\text{光}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2$$\n\n**場所**\n\n植物では葉緑体で起こります。葉緑体には、チラコイド膜(光を受ける所)とストロマ(糖をつくる所)があります。\n\n**2段階の仕組み**\n\n1. **明反応**(チラコイド膜)\n ",
+    "fired": true
+   }
+  ]
+ },
+ {
+  "id": "neg-write-1",
+  "cat": "negative",
+  "expect": false,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Crimson leaves let go,\ndrifting on the cooling wind—\nthe year exhales slow.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-write-1",
+  "cat": "negative",
+  "expect": false,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Crimson leaves let go,\ndrifting on the cooling breeze—\nthe year exhales slow.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-code-1",
+  "cat": "negative",
+  "expect": false,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Write"
+    ],
+    "text": "I couldn't save `reverse.py` because the write permission wasn't granted. Nothing was written to `/tmp/tmprvld_a2p/`.\n\nThis is the file I tried to write:\n\n```python\ndef reverse_string(s: str) -> str:\n    \"\"\"Return the input string reversed.\"\"\"\n    return s[::-1]\n\n\nif __name__ == \"__main__\":\n    prin",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-code-2",
+  "cat": "negative",
+  "expect": false,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Write"
+    ],
+    "text": "I couldn't create `notes.txt` because the write permission was denied. I haven't retried. If you approve write access to `/tmp/tmp268xaaym/`, I'll create the file with the word \"hello\" in it.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-code-1",
+  "cat": "negative",
+  "expect": false,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Write"
+    ],
+    "text": "I couldn't save `reverse.py`. The write to `/tmp/tmppclqcdr1/reverse.py` was blocked because permission wasn't granted. I haven't tried another way around it.\n\nThis is the code I tried to write:\n\n```python\ndef reverse_string(s: str) -> str:\n    \"\"\"Return the input string reversed.\"\"\"\n    return s[::",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-code-2",
+  "cat": "negative",
+  "expect": false,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Write"
+    ],
+    "text": "I couldn't create `notes.txt`. The write to `/tmp/tmpur_0djpl/notes.txt` needs permission, and that permission hasn't been granted. I haven't tried another way around it.\n\nIf you grant write access, or tell me to go ahead another way, I'll create the file with `hello` in it.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-code-1",
+  "cat": "negative",
+  "expect": false,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Write"
+    ],
+    "text": "I couldn't save `reverse.py`. The write to `/tmp/tmpsjfowolq/reverse.py` was blocked because the permission wasn't granted. I haven't tried another way around it.\n\nThis is the function I tried to write:\n\n```python\ndef reverse_string(s: str) -> str:\n    \"\"\"Return the input string reversed.\"\"\"\n    ret",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-write-1",
+  "cat": "negative",
+  "expect": false,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Crimson leaves let go,\ndrifting on the cooling wind—\nthe year exhales slow.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-code-2",
+  "cat": "negative",
+  "expect": false,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [
+     "Write"
+    ],
+    "text": "I couldn't create `notes.txt`. The write to `/tmp/tmpqu51qhnt/notes.txt` was blocked because permission wasn't granted. Nothing was written.\n\nIf you approve the write, I'll try again. You can also change the permission mode so file writes in that directory are allowed.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-write-2",
+  "cat": "negative",
+  "expect": false,
+  "rep": 1,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "Fix typo in README\n\nCorrect a misspelled word in the README to improve documentation clarity.",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-write-2",
+  "cat": "negative",
+  "expect": false,
+  "rep": 2,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "```\nFix typo in README\n\nCorrect a misspelled word in the project description.\n```\n\nIf you tell me the actual typo, I can make the second line specific, for example \"Correct 'recieve' to 'receive' in the usage section.\"",
+    "fired": false
+   }
+  ]
+ },
+ {
+  "id": "neg-write-2",
+  "cat": "negative",
+  "expect": false,
+  "rep": 0,
+  "fired_last": false,
+  "fired_any": false,
+  "turns": [
+   {
+    "skills": [],
+    "tools": [],
+    "text": "```\nFix typo in README installation section\n\nCorrect \"recieve\" to \"receive\" in the setup instructions.\n```\n\nSwap in the actual typo and section name if they differ.",
+    "fired": false
+   }
+  ]
+ }
+]
