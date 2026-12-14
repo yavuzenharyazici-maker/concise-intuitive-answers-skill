@@ -2,6 +2,11 @@
 
 Changes to how answers are written. Repository and packaging changes are left out.
 
+## 2.7.5
+
+- Brief mode: one paragraph, no list, count sentences and drop the weakest if over 3; safety answers get one hazard sentence and one action sentence.
+- Inline math: examples of digit-first spans and how to reword them, plus a check of each span's first character before sending.
+
 ## 2.7.4
 
 - The skill now says the 40-character inline limit comes from the author's own tests, not from official documentation.
