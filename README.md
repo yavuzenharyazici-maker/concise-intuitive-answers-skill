@@ -38,27 +38,37 @@ The second answer shows a check you can follow, writes the formula as LaTeX that
 
 ## Measured, not claimed
 
-The test suite has 43 cases and lives on the [`evals` branch](https://github.com/yavuzenharyazici-maker/concise-intuitive-answers-skill/tree/evals), outside the plugin. Each case has a rubric for what a good answer contains. Results on Claude Sonnet, 3 runs per case:
+The test suite has 67 cases: 54 single questions and 13 that continue an earlier conversation. It lives on the [`evals` branch](https://github.com/yavuzenharyazici-maker/concise-intuitive-answers-skill/tree/evals), outside the plugin. Each case has a rubric for what a good answer contains. Results for v2.7.6 on Claude Sonnet, 3 runs per case:
 
 | | Rubric passes |
 |---|---|
-| Without the plugin | 73 of 96 (76%) |
-| With the plugin, v2.3.0 | 113 of 120 (94%) |
+| Without the plugin, single questions | 87 of 162 (54%) |
+| With the plugin, single questions | 141 of 162 (87%) |
+| With the plugin, continued conversations | 37 of 39 (95%) |
 
 Where the plugin made the largest difference:
 
 | Case | Without | With |
 |---|---|---|
 | A derivative asked in Arabic: steps, intuition, check | 0/3 | 3/3 |
-| The savings-rate question above | 0/3 | 3/3 |
-| Voltage and current explained with an analogy and its limits | 0/3 | 2/3 |
-| A sound plan confirmed without invented objections | 0/3 | 3/3 |
+| A dice probability asked in Turkish | 0/3 | 3/3 |
+| "I solved x² = 4x by dividing by x": the lost solution x = 0 is pointed out | 0/3 | 3/3 |
+| A buggy average function fixed without rewriting it | 0/3 | 3/3 |
+
+Where it still falls short:
+
+| Case | Without | With |
+|---|---|---|
+| "Kısaca" (Turkish for "briefly") is not taken as a request for a short answer | 0/3 | 0/3 |
+| A short "no" to skipping payment tests stays within 3 sentences | 3/3 | 1/3 |
+| The savings-rate question above writes the formula in LaTeX | 0/3 | 0/3 |
 
 Read these numbers with their limits:
 
 - The judge is a model (Sonnet), not a person. The owner hand-labeled 15 borderline answers to align the rubrics.
 - All runs are Claude Code sessions. Behavior in claude.ai chat was not measured.
-- The "without" row covers 35 of the cases and the "with" row 40, because a usage limit cut one run short. Two cases were added after this measurement.
+- The continued-conversation cases have no "without" run.
+- 24 of the cases were written to be hard, so these rates are lower than the earlier 94% on 43 cases (v2.3.0). The two runs are not directly comparable.
 - Compliance is probabilistic. No prompt makes a model follow a rule every time.
 
 ## What it does
@@ -116,7 +126,7 @@ The plugin is plain text with no scripts and no network access. As with any thir
 - **Search depends on the surface.** Without a search tool, facts cannot be checked online, and Claude flags the claims it could not verify instead.
 - **Contested value questions.** On moral, political or religious questions where the disagreement is about values, factual errors are corrected plainly and the strongest positions are laid out, without a personal verdict.
 - **Some inline math can still show as raw text.** Claude's apps leave an inline formula that starts with a digit, such as `$1.05^9 = 1.55$`, as raw text. The skill tells Claude to put number calculations in display math, but in testing worked problems still had at least one such formula in 18 of 30 answers, down from 29 of 30. Display equations and formulas that start with a symbol render normally.
-- **Short answers are short, not minimal.** In testing, "tl;dr" answers ran 50 to 90 words. Topics with a necessary exception, such as leap years, ran to about 100.
+- **Short answers are short, not minimal.** In testing on v2.7.6, most short answers ran 40 to 75 words, but 4 of 18 ran past 100 words. A request for brevity in another language, such as Turkish "Kısaca", may not switch on brief mode.
 
 ## Tests and changes
 
