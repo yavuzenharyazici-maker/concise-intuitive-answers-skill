@@ -115,6 +115,7 @@ The plugin is plain text with no scripts and no network access. As with any thir
 - **Do not combine it with other answer-style plugins.** Two style plugins give Claude contradictory rules. Turn the other one off.
 - **Search depends on the surface.** Without a search tool, facts cannot be checked online, and Claude flags the claims it could not verify instead.
 - **Contested value questions.** On moral, political or religious questions where the disagreement is about values, factual errors are corrected plainly and the strongest positions are laid out, without a personal verdict.
+- **Some inline math can still show as raw text.** Claude's apps leave an inline formula that starts with a digit, such as `$1.05^9 = 1.55$`, as raw text. The skill tells Claude to put number calculations in display math, but in testing worked problems still had at least one such formula in 18 of 30 answers, down from 29 of 30. Display equations and formulas that start with a symbol render normally.
 - **Short answers are short, not minimal.** In testing, "tl;dr" answers ran 50 to 90 words. Topics with a necessary exception, such as leap years, ran to about 100.
 
 ## Tests and changes

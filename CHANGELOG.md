@@ -2,6 +2,11 @@
 
 Changes to how answers are written. Repository and packaging changes are left out.
 
+## 2.7.6
+
+- Worked steps: each calculation goes in a display equation under its sentence; inline math holds only symbols. A number with its unit is plain text or follows its symbol (`$F = 6.41\,\text{N}$`). `PREFERENCES.md` carries the same rule.
+- Known limit: this reduces digit-first inline spans but does not remove them (18 of 30 test answers still had one, down from 29 of 30). The README says so under Limits.
+
 ## 2.7.5
 
 - Brief mode: one paragraph, no list, count sentences and drop the weakest if over 3; safety answers get one hazard sentence and one action sentence.
